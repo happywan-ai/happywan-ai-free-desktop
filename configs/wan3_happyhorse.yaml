@@ -1,0 +1,5 @@
+default_engine: happyhorse-1.1
+fallback_engine: wan-3.0
+resolution: 1280x720
+native_audio: true
+comfyui_bridge: true
